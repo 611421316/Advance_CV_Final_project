@@ -286,7 +286,8 @@ def build_report(results_dir: Path, out_pdf: Path, author: str, dataset_label: s
     ))
     story.append(Paragraph(
         "• <b>Source Code &amp; Course:</b> Full reproducible prototype available at "
-        "<i>https://github.com/611421316/Advance_CV_Final_project</i> · Barcode decoding: <i>zxing-cpp</i> (Apache-2.0). "
+        "<a href='https://github.com/611421316/Advance_CV_Final_project' color='#0f4c5c'><u>https://github.com/611421316/Advance_CV_Final_project</u></a> "
+        "· Barcode decoding: <i>zxing-cpp</i> (Apache-2.0). "
         "Developed for <i>Advanced Computer Vision and Practical Applications</i> (Prof. Yueh-Cheng Huang, CSIE, NDHU).",
         s_small,
     ))

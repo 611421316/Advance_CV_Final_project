@@ -1,6 +1,7 @@
 # ExpiryGuard — Expiry Date Scanner & Shelf-Life Alert
 
 **NDHU Advanced Computer Vision · Final Project**  
+**Author:** Vo Cong Vinh (611421316) · **Repository:** https://github.com/611421316/Advance_CV_Final_project  
 Three-stage computer vision pipeline: **Text Detection (Find) → Text Recognition (Read) → Date Validation & Shelf-Life Triage (Check)**.
 
 ## Problem
