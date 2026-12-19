@@ -1,0 +1,36 @@
+﻿filename,category,gt_date,gt_status,v1_date,v1_exact,v1_status_ok,v2_date,v2_exact,v2_status_ok,v2_format,v2_pass,v2_conf,v2_raw
+image_01.jpg,scale_label_plu,2026-12-23,URGENT,UNREADABLE,False,False,2026-12-23,True,True,taiwan_scale_plu,raw,0.993,2026.12.230701
+image_02.jpg,scale_label_plu,2026-12-20,URGENT,UNREADABLE,False,False,2026-12-20,True,True,taiwan_scale_plu,raw,0.982,2026.12.203366
+image_03.jpg,scale_label_plu,2026-12-23,URGENT,UNREADABLE,False,False,2026-12-23,True,True,taiwan_scale_plu,raw,0.975,2026.12.230705
+image_04.jpg,scale_label_plu,2027-02-15,OK,UNREADABLE,False,False,UNREADABLE,False,False,none,raw,0.0,
+image_05.jpg,scale_label_plu,2026-12-20,URGENT,UNREADABLE,False,False,2026-12-20,True,True,taiwan_scale_plu,raw,0.986,2026.12.200833
+image_06.jpg,scale_label_plu,2026-12-20,URGENT,UNREADABLE,False,False,2026-12-20,True,True,taiwan_scale_plu,raw,0.977,2026.12.200965
+image_07.jpg,scale_label_plu,2026-12-21,URGENT,UNREADABLE,False,False,2026-12-21,True,True,taiwan_scale_plu,raw,0.975,2026.12.213428
+image_08.jpg,scale_label_plu,2026-12-19,EXPIRED,UNREADABLE,False,False,2026-12-19,True,True,taiwan_scale_plu,raw,0.941,2026.12.190931
+image_09.jpg,scale_label_plu,2026-12-21,URGENT,UNREADABLE,False,False,2026-12-21,True,True,taiwan_scale_plu,raw,0.992,2026.12.213151
+image_10.jpg,scale_label_plu,2026-12-20,URGENT,UNREADABLE,False,False,2026-12-20,True,True,taiwan_scale_plu,raw,0.972,2026.12.200615
+image_11.jpg,standard_gregorian,2026-12-20,URGENT,2026-12-20,True,True,2026-12-20,True,True,gregorian_ymd,raw,0.997,2026.12.20
+image_12.jpg,dual_mfg_exp,2027-11-02,OK,2026-11-03,False,False,2027-11-02,True,True,gregorian_ymd,raw,0.969,有效日期：2027/11/02
+image_13.jpg,dot_matrix_carton,2026-12-23,URGENT,UNREADABLE,False,False,2026-12-23,True,True,gregorian_ymd,gray_dot_join,0.916,2026.12.23 正1340F042
+image_14.jpg,dot_matrix_carton,2026-12-25,URGENT,UNREADABLE,False,False,2026-12-25,True,True,gregorian_ymd,clahe_sharpen,0.862,2026.12-25 -1131E0B1
+image_15.jpg,scale_label_plu,2027-02-13,OK,UNREADABLE,False,False,UNREADABLE,False,False,none,raw,0.0,
+image_16.jpg,dot_matrix_carton,2026-12-25,URGENT,UNREADABLE,False,False,2026-12-25,True,True,gregorian_ymd,clahe_sharpen,0.9,2026.12.25 1320021
+image_17.jpg,compact_yyyymmdd,2026-12-26,URGENT,UNREADABLE,False,False,2026-12-26,True,True,compact_yyyymmdd,raw,0.989,T20261226KT19
+image_18.jpg,dot_matrix_carton,2026-12-22,URGENT,UNREADABLE,False,False,2026-12-22,True,True,gregorian_ymd,gray_dot_join,0.898,2026.12.22 A1057
+image_19.jpg,dot_matrix_hard,2026-12-29,SOON,UNREADABLE,False,False,UNREADABLE,False,False,none,raw,0.0,
+image_20.jpg,compact_yyyymmdd,2027-01-24,OK,UNREADABLE,False,False,2027-01-24,True,True,compact_yyyymmdd,raw,0.996,20270124
+image_21.jpg,european_dmy,2029-06-14,OK,UNREADABLE,False,False,2029-06-14,True,True,gregorian_dmy,raw,0.997,14/06/2029
+image_22.jpg,wide_spaced_inkjet,2027-07-07,OK,UNREADABLE,False,False,UNREADABLE,False,False,none,raw,0.0,
+image_23.jpg,compact_yyyymmdd,2027-08-19,OK,UNREADABLE,False,False,2027-08-19,True,True,compact_yyyymmdd,clahe_sharpen,0.991,有效20270819
+image_24.jpg,standard_gregorian,2027-07-15,OK,2027-07-15,True,True,2027-07-15,True,True,gregorian_ymd,raw,0.992,2027.07.15.
+image_25.jpg,scale_label_plu,2026-12-22,URGENT,UNREADABLE,False,False,2026-12-22,True,True,taiwan_scale_plu,raw,0.97,2026.12.229500
+image_26.jpg,scale_label_plu,2026-12-21,URGENT,UNREADABLE,False,False,2026-12-21,True,True,taiwan_scale_plu,raw,0.995,2026.12.210758
+image_27.jpg,scale_label_plu,2026-12-25,URGENT,UNREADABLE,False,False,2026-12-25,True,True,taiwan_scale_plu,raw,0.954,2026.12.253253
+image_28.jpg,standard_gregorian,2027-06-20,OK,2027-06-20,True,True,2027-06-20,True,True,gregorian_ymd,raw,0.981,2027.6.20
+image_29.jpg,scale_label_plu,2027-03-04,OK,UNREADABLE,False,False,2027-03-04,True,True,taiwan_scale_plu,raw,0.973,2027.3.43292
+image_30.jpg,standard_gregorian,2027-01-21,OK,2027-01-21,True,True,2027-01-21,True,True,gregorian_ymd,raw,0.992,2027.01.21R12
+image_31.jpg,scale_label_plu,2026-12-19,EXPIRED,UNREADABLE,False,False,2026-12-19,True,True,taiwan_scale_plu,raw,0.989,2026.12.190931
+image_32.jpg,scale_label_plu,2026-12-19,EXPIRED,UNREADABLE,False,False,2026-12-19,True,True,taiwan_scale_plu,raw,0.96,2026.12.193364
+image_33.jpg,scale_label_plu,2026-12-23,URGENT,UNREADABLE,False,False,2026-12-23,True,True,taiwan_scale_plu,raw,0.994,2026.12.239485
+image_34.jpg,scale_label_plu,2026-12-19,EXPIRED,UNREADABLE,False,False,2026-12-19,True,True,taiwan_scale_plu,raw,0.991,2026.12.190931
+image_35.jpg,scale_label_plu,2026-12-23,URGENT,UNREADABLE,False,False,2026-12-23,True,True,taiwan_scale_plu,raw,0.993,2026.12.230701

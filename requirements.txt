@@ -1,0 +1,10 @@
+rapidocr-onnxruntime
+opencv-python-headless
+pillow
+pillow-heif
+streamlit
+pandas
+matplotlib
+zxing-cpp
+reportlab
+python-pptx

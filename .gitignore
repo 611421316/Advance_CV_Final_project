@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+data/sample_synthetic/
+data/my_photos/labels_template.csv
+results/sample_check/
+pitch/
+report/
+*.zip
